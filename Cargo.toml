@@ -1,0 +1,9 @@
+[package]
+name = "agri_drone_ndvi_crop_analyzer_rust_axum_v2026_b54"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
